@@ -286,28 +286,6 @@ compiled components, notices, and redistribution obligations. A production
 release should include an SBOM and customer-specific legal review rather than
 making a blanket license claim.
 
-## Private evaluation
-
-A private evaluation is designed for a customer's own Unity Catalog Volume and
-serverless configuration. It can include:
-
-- private ARM64 and x86_64 PDFium wrapper wheels plus the `adaptive_pdf_rag`
-  evaluation package
-- a side-by-side extraction and chunk-quality study
-- DBU and latency telemetry from the customer's `system.billing.usage`
-- document/page digest verification
-- incremental revision-diff testing
-- paired plain/layout retrieval evaluation
-- security, dependency, and licensing review artifacts
-
-To request a shadow-test pilot, provide:
-
-1. cloud provider and Databricks region
-2. approximate monthly PDF/page volume
-3. document mix: native, scanned, mixed, tables, or schematics
-4. compliance and deployment constraints
-5. whether the primary goal is accuracy, latency, DBU reduction, or all three
-
 Contact:
 
 - **GitHub Discussions:** enable Discussions on the public architecture
