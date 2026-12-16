@@ -310,7 +310,6 @@ To request a shadow-test pilot, provide:
 
 Contact:
 
-- **Email:** `[contact-email]`
 - **GitHub Discussions:** enable Discussions on the public architecture
   repository and open a private-evaluation thread.
 
