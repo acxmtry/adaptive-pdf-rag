@@ -1,1 +1,1 @@
-[production architecture](./databricks_architecture_reconciliation.md).
+[production architecture](./databricks_production_architecture.png)
