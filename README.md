@@ -8,8 +8,7 @@ enterprise RAG ingestion.**
 > trade-offs, and measured Databricks Serverless telemetry. It does not publish
 > source code, compiled wheels, document corpora, or customer data.
 >
-> Enterprise platform teams can request a private shadow-test evaluation in
-> their own workspace. See [Private evaluation](#private-evaluation).
+
 
 ![Adaptive PDF RAG on Databricks](./databricks_production_architecture.png)
 
