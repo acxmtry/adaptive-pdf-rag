@@ -187,12 +187,6 @@ submitted on every run. Incremental extraction is proportional to changed input:
 | Data boundary | May require external service egress | Runs inside the customer's Databricks boundary |
 | GPU dependence | May be required for layout models | Not required for extraction, OCR fallback, BM25, or diff |
 
-The companion AI/BI model illustrates a worked enterprise scenario of 55 million
-skipped pages, approximately **$827.5K annual savings**, and **840% ROI**.
-These values are scenario outputs, not a guarantee and should be recalculated
-with the customer's page volume, retry rate, DBU rate, OCR mix, and embedding
-costs.
-
 ## Why not use LlamaParse or `ai_parse_document`?
 
 LlamaParse and Databricks `ai_parse_document` can be useful for ad-hoc
