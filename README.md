@@ -1,1 +1,1 @@
-[READ ME](./GITHUB_ARCHITECTURE_INTRO.md)
+[production architecture](./databricks_architecture_reconciliation.md).
